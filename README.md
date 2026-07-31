@@ -36,31 +36,27 @@ Tiny Chilly checks the [OpenWeatherMap One Call API 3.0](https://openweathermap.
 
 | Part | Details |
 |------|---------|
-| **3D printer** | FDM printer with white/black filament recommended |
+| **3D printer** | FDM printer with clear and black filament recommended |
 | **PLA or PETG filament** | PLA works well; PETG is more heat-resistant |
-| **Light diffuser** | The board's acrylic cover or a piece of white paper behind the body |
 
 ---
 
 ## 3D Printing
 
-All print files are in the `3d-models/` folder. The project went through several body revisions — here's what to print:
+All print files are in the `3d-models/` folder.
 
 | File | Description |
 |------|-------------|
-| `Body8.stl` | Latest penguin body (recommended) |
-| `Base5.stl` | Latest base (recommended) |
+| `Body8.stl` | Penguin body |
 | `Chilly Hollow.stl` | Hollow body variant for better light diffusion |
-| `Chilly Prints.3mf` | Full project file with all parts and settings |
-| `Final Body Print.3mf` | Final body print configuration |
 
 ### Print Settings (recommended)
 
 - **Layer height:** 0.2 mm
 - **Infill:** 15–20%
-- **Supports:** Not needed for most parts
-- **Material:** White PLA for the body (diffuses LED light nicely), black PLA for accents
-- **Colors:** Print the body in white or light grey for the best LED glow effect
+- **Supports:** Not needed
+- **Material:** Clear PLA for the body (diffuses LED light nicely), black PLA for the base
+- **Colors:** Print the body in clear for the best LED glow effect
 
 ---
 
@@ -251,7 +247,7 @@ chilly/
   CHILLY_USER_GUIDE.md    — Detailed user guide
   QUICK_START_STICKER.md  — Quick reference card
 
-3d-models/                — STL and 3MF print files
+3d-models/                — STL print files (Body8.stl, Chilly Hollow.stl)
 
 README.md                 — This file
 LICENSE                   — MIT License
